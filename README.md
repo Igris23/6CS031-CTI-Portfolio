@@ -5,6 +5,7 @@ Sunnatbek Sobirov (2461876), University of Wolverhampton, Semester 1, 2026-27.
 This repository holds the complete practical portfolio for the module: all ten weekly workshops, each as a full-length write-up, a Markdown version and the original evidence (screenshots, data and lab files).
 
 - [SunnatbekSobirov-2461876-6CS031-Portfolio.docx](SunnatbekSobirov-2461876-6CS031-Portfolio.docx) – the compiled portfolio (all ten workshops, max 500 words each). This is the version submitted for assessment.
+- [SunnatbekSobirov-2461876-6CS031-Portfolio.md](SunnatbekSobirov-2461876-6CS031-Portfolio.md) – the same compiled portfolio as Markdown (readable directly on GitHub).
 
 Each workshop folder contains the report (`.docx`), the same report as Markdown (`.md`) and an evidence folder.
 
